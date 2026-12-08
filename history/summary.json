@@ -42,22 +42,22 @@
     "url": "rs-ny.rustdesk.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "rust-desk-public-rendezvous-server",
-    "status": "down",
+    "status": "up",
     "uptime": "59.42%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.96%",
     "time": 166,
-    "timeDay": 419,
-    "timeWeek": 531,
-    "timeMonth": 565,
-    "timeYear": 184,
+    "timeDay": 454,
+    "timeWeek": 530,
+    "timeMonth": 563,
+    "timeYear": 185,
     "dailyMinutesDown": {
       "2026-02-05": 53,
       "2026-03-11": 59,
       "2026-04-13": 75,
-      "2026-12-08": 0
+      "2026-12-08": 8
     }
   },
   {
